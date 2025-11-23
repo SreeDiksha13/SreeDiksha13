@@ -1,5 +1,6 @@
 # 💫 About Me:
-🛠 I’m currently working on: Full-stack development projects using modern tech stacks.<br>🌱 I’m currently learning: Advanced backend integrations, database optimization, and frontend frameworks.<br>💬 Ask me about: Building projects from scratch, picking the right tech stack, and debugging stubborn issues.<br><br>⚡ Fun fact: I can debug faster with coffee in hand than without it. ☕
+🛠 I’m currently working on: Full-stack development projects using modern tech stacks and Data Analysis .💬 Ask me about: Building projects from scratch, picking the right tech stack, and debugging stubborn issues.<br><br>⚡ Fun fact: I can debug faster with coffee in hand than without it. ☕
+
 
 
 ## 🌐 Socials:
